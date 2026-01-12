@@ -6,7 +6,6 @@
 //
 // ENDPOINT: ws://localhost:3000/ws/sede/:idSede
 // Ejemplo: ws://localhost:3000/ws/sede/1 (conecta a la sede 1)
-//
 
 package websocket
 
