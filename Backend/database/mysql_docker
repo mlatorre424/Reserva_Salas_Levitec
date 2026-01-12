@@ -1,0 +1,1 @@
+docker run --name my-mysql -v /my/custom/conf.d:/etc/mysql/conf.d -e MYSQL_ROOT_PASSWORD=1234 -e MYSQL_DATABASE=reserva_salas -e MYSQL_USER=mlatorre -e MYSQL_PASSWORD=1234 -p 3306:3306 -d mysql:8.0
